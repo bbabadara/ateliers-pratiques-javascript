@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail — Cours JavaScript Fondamentaux → Full-Stack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .card-link { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-link:hover { transform: translateY(-2px), box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+    <header class="bg-yellow-700 text-white">
+        <div class="max-w-6xl mx-auto px-6 py-12">
+            <p class="text-yellow-200 text-sm font-semibold uppercase tracking-wider">Cours de programmation JavaScript</p>
+            <h1 class="text-4xl font-bold mt-2">JavaScript Fondamentaux → Full-Stack</h1>
+            <p class="mt-3 text-yellow-100">Apprenez JavaScript du navigateur au serveur : fondamentaux, DOM, fetch, promesses, modules ES6+, SPA, Node.js, Express, API REST, frontend framework, tests et déploiement. Fil rouge : bibliothèque numérique.</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold text-slate-800 mb-8">Choisissez votre atelier</h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Phase 1 : Fondamentaux -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-6">🟨 Phase 1 — Fondamentaux JavaScript</div>
+
+            <a href="atelier-00-installation-premier-script/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">00</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Premier script JavaScript</h3>
+                <p class="text-sm text-slate-600 mb-4">console.log, variables, alert, navigateur et Node.js</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <a href="atelier-01-variables-types-operateurs/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">01</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Variables, types et opérateurs</h3>
+                <p class="text-sm text-slate-600 mb-4">let, const, var, types dynamiques, opérateurs, casts</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <a href="atelier-02-structures-controle/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">02</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Structures de contrôle</h3>
+                <p class="text-sm text-slate-600 mb-4">if/else, switch, boucles for/while/for-of</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <a href="atelier-03-fonctions-tableaux/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">03</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Fonctions et tableaux</h3>
+                <p class="text-sm text-slate-600 mb-4">function, arrow functions, map, filter, reduce</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <a href="atelier-04-objets-json/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">04</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Objets et JSON</h3>
+                <p class="text-sm text-slate-600 mb-4">Objets, propriétés, méthodes, JSON.stringify, JSON.parse</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <!-- Phase 2 : Web et DOM -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-6 mt-6">🟨 Phase 2 — Web, DOM et réseau</div>
+
+            <a href="atelier-05-dom-manipulation/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">05</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">DOM et manipulation HTML</h3>
+                <p class="text-sm text-slate-600 mb-4">document.getElementById, createElement, innerHTML, création d'éléments</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur</span>
+                </div>
+            </a>
+
+            <a href="atelier-06-evenements-interactions/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">06</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Événements et interactions</h3>
+                <p class="text-sm text-slate-600 mb-4">addEventListener, clic, saisie, formulaires, événements clavier</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur</span>
+                </div>
+            </a>
+
+            <a href="atelier-07-fetch-api-rest/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">07</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Requêtes HTTP et fetch</h3>
+                <p class="text-sm text-slate-600 mb-4">fetch, API REST, JSON, codes HTTP, gestion d'erreurs</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur</span>
+                </div>
+            </a>
+
+            <a href="atelier-08-promesses-async-await/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">08</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Promesses et async/await</h3>
+                <p class="text-sm text-slate-600 mb-4">Promise, async/await, gestion d'erreurs try/catch</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <!-- Phase 3 : Architecture modulaire et SPA -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-6 mt-6">🟨 Phase 3 — Architecture modulaire et SPA</div>
+
+            <a href="atelier-09-modules-es6/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">09</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Modules ES6+</h3>
+                <p class="text-sm text-slate-600 mb-4">import, export, export default, architecture modulaire</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <a href="atelier-10-stockage-local/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">10</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Stockage local</h3>
+                <p class="text-sm text-slate-600 mb-4">localStorage, sessionStorage, cookies, données persistantes</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur</span>
+                </div>
+            </a>
+
+            <a href="atelier-11-spa-router-maison/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">11</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Single Page Application (SPA)</h3>
+                <p class="text-sm text-slate-600 mb-4">Routeur maison, vues dynamiques, hash-based routing</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur</span>
+                </div>
+            </a>
+
+            <a href="atelier-12-api-rest-client/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">12</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">API REST côté client</h3>
+                <p class="text-sm text-slate-600 mb-4">Consommation d'API REST avec fetch, affichage de données distantes</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur</span>
+                </div>
+            </a>
+
+            <!-- Phase 3 : Backend Node.js -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-6 mt-6">🟨 Phase 4 — Backend Node.js et API REST</div>
+
+            <a href="atelier-13-nodejs-express/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">13</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Node.js et Express</h3>
+                <p class="text-sm text-slate-600 mb-4">Serveur HTTP, routes, middlewares, gestion des requêtes</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Node.js</span>
+                </div>
+            </a>
+
+            <a href="atelier-14-base-donnees-node/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">14</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Base de données avec Node.js</h3>
+                <p class="text-sm text-slate-600 mb-4">SQLite, requêtes SQL, modèles, relations</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Node.js</span>
+                </div>
+            </a>
+
+            <a href="atelier-15-authentification-sessions/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">15</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Authentification et sessions</h3>
+                <p class="text-sm text-slate-600 mb-4">express-session, JWT, hachage de mots de passe, protection de routes</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Node.js</span>
+                </div>
+            </a>
+
+            <a href="atelier-16-api-rest-complete/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">16</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">API REST complète</h3>
+                <p class="text-sm text-slate-600 mb-4">CRUD complet, validation, codes HTTP, middleware d'authentification</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Node.js</span>
+                </div>
+            </a>
+
+            <!-- Phase 5 : Frontend framework et déploiement -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-6 mt-6">🟨 Phase 5 — Frontend framework et déploiement</div>
+
+            <a href="atelier-17-frontend-framework/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">17</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Frontend framework</h3>
+                <p class="text-sm text-slate-600 mb-4">Composants, état, props, rendu conditionnel, listes</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Navigateur / Node</span>
+                </div>
+            </a>
+
+            <a href="atelier-18-tests-unitaires/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">18</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Tests unitaires</h3>
+                <p class="text-sm text-slate-600 mb-4">Jest ou Vitest, tests de fonctions, tests d'intégration</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Node.js</span>
+                </div>
+            </a>
+
+            <a href="atelier-19-outils-build-deploiement/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">19</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Outils de build et déploiement</h3>
+                <p class="text-sm text-slate-600 mb-4">Vite, Webpack, build de production, déploiement</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Node.js</span>
+                </div>
+            </a>
+
+            <a href="atelier-20-projet-final/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <span class="text-yellow-700 font-bold text-lg">20</span>
+                    </div>
+                    <span class="text-sm font-medium text-yellow-700">JS</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Projet final complet</h3>
+                <p class="text-sm text-slate-600 mb-4">Application full-stack bibliothèque : frontend SPA + API REST Node.js</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-yellow-50 text-yellow-700 text-xs font-bold rounded">Full-stack</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- Projet intercours -->
+        <div class="mt-12 bg-yellow-50 rounded-xl shadow-sm border border-yellow-200 p-8">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="bg-yellow-600 p-3 rounded-lg">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <span class="text-sm font-medium text-yellow-700">Projet interconnecté</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Projet transversal — Médiathèque complète</h3>
+            <p class="text-sm text-slate-600 mb-4">Une application complète qui assemble JavaScript (frontend SPA + backend Node.js) avec les autres cours du dépôt.</p>
+            <a href="../projet-intercours/README.md" class="mt-4 inline-block bg-yellow-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-yellow-700 transition">Voir le projet interconnecté</a>
+        </div>
+
+        <!-- Parcours suggéré -->
+        <div class="mt-12 bg-white rounded-xl shadow-sm border border-slate-200 p-8">
+            <h3 class="font-bold text-lg mb-4">🗺️ Parcours d'apprentissage suggéré</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 p-4 rounded-lg">
+                    <h4 class="font-bold text-slate-800 mb-2">Parcours débutant complet</h4>
+                    <ol class="text-sm text-slate-600 space-y-2 list-disc pl-5">
+                        <li>Ateliers 00 à 04 : Fondamentaux JavaScript</li>
+                        <li>Ateliers 05 à 08 : DOM, événements, fetch, promesses</li>
+                        <li>Ateliers 09 à 12 : Modules, stockage, SPA, API client</li>
+                        <li>Ateliers 13 à 16 : Node.js, base de données, auth, API REST</li>
+                        <li>Ateliers 17 à 20 : Framework frontend, tests, build, projet final</li>
+                    </ol>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-lg">
+                    <h4 class="font-bold text-slate-800 mb-2">Parcours rapide (essentiels)</h4>
+                    <ol class="text-sm text-slate-600 space-y-2 list-disc pl-5">
+                        <li>Ateliers 00 à 03 : Fondamentaux</li>
+                        <li>Ateliers 05 à 07 : DOM et fetch</li>
+                        <li>Atelier 09 : Modules ES6+</li>
+                        <li>Ateliers 13 à 16 : Node.js et API REST</li>
+                        <li>Atelier 20 : Projet final</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
